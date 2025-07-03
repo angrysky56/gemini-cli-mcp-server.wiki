@@ -3,7 +3,9 @@ What GEMINI.md Does
 Hierarchical Context System:
 
 Global: ~/.gemini/GEMINI.md - applies to all projects
+
 Project: ./GEMINI.md - applies to entire project
+
 Local: ./src/GEMINI.md - applies to specific modules
 
 The AI combines all found files, with more specific instructions taking precedence.
