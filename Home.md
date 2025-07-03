@@ -43,15 +43,15 @@ This is an e-commerce platform for vintage books.
 Powerful Combinations
 
 Smart Code Analysis:
-bash# The AI will analyze with full project context
+The AI will analyze with full project context
 gemini_analyze_code directory="./src" query="Review for security vulnerabilities, keeping in mind this is a payment processing system"
 
 Context-Aware Generation:
-bash# Will follow your exact architectural patterns
+Will follow your exact architectural patterns
 gemini_generate_app description="Add user authentication" output_directory="./src/auth"
 
 Intelligent Git Assistance:
-bash# Understands your branching strategy and code standards
+Understands your branching strategy and code standards
 gemini_git_assist repository_path="." operation="Create a feature branch for the new checkout flow"
 
 Want to set up a GEMINI.md for your workstation project? I can help create one that maximizes the AI's understanding of your specific needs and coding preferences.
