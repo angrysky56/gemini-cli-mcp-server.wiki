@@ -1,5 +1,7 @@
 GEMINI.md files are a powerful feature for project-specific AI customization! Based on the masterclass document, they're like "standing orders" that turn the generic Gemini model into a specialist for your specific codebase.
+
 What GEMINI.md Does
+
 Hierarchical Context System:
 
 Global: ~/.gemini/GEMINI.md - applies to all projects
