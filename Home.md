@@ -54,4 +54,4 @@ Intelligent Git Assistance:
 Understands your branching strategy and code standards
 gemini_git_assist repository_path="." operation="Create a feature branch for the new checkout flow"
 
-Want to set up a GEMINI.md for your workstation project? I can help create one that maximizes the AI's understanding of your specific needs and coding preferences.
+**Want to set up a GEMINI.md for your workstation project? I can help create one that maximizes the AI's understanding of your specific needs and coding preferences.**
